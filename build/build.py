@@ -1801,11 +1801,13 @@ def build_legal():
       <li>A copy of the layout and of the page&rsquo;s cards in the browser&rsquo;s extension storage on the user&rsquo;s own computer, so the page opens quickly and works offline. Clear Cache in Settings removes the card copy, and removing the extension removes all of it.</li>
       <li>Microsoft access tokens, kept in browser memory only and never written to disk.</li>
     </ul>
+    <h2>Text the User Chooses to Send</h2>
+    <p>When the user types in the ask box and presses Enter, the extension opens that text in the destination the user has picked: Claude, Microsoft Copilot or the browser&rsquo;s default search engine. When the user opens a saved prompt in Claude, the prompt text goes to Claude. This happens only when the user takes that step, and the receiving service handles the text under its own privacy policy.</p>
     <h2>What It Does Not Do</h2>
     <ul>
       <li>It does not read the pages the user visits or their browsing history.</li>
-      <li>It does not send any data to J.T. Barnes &amp; Associates, PLLC or to anyone other than Microsoft, whose services hold the user&rsquo;s own data.</li>
-      <li>It does not sell, share or use data for advertising, credit or lending decisions, or any purpose other than showing the start page.</li>
+      <li>Apart from text the user chooses to send as described above, it does not send any data to anyone other than Microsoft, whose services hold the user&rsquo;s own data.</li>
+      <li>It does not sell or use data for advertising, credit or lending decisions, or any purpose other than providing the start page.</li>
     </ul>
     <h2>Removing Access</h2>
     <p>The user can sign out in Settings, remove the extension, or revoke the app&rsquo;s access in their Microsoft account. The layout file and the reply files can be deleted from OneDrive at any time.</p>
