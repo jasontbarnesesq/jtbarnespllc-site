@@ -1776,6 +1776,46 @@ def build_legal():
 </section>'''
     page("/legal/privacy/", "Privacy Policy", f"Privacy policy for {SITE['domain']}.", body)
 
+    # Privacy policy for the Barnes New Tab browser extension (Chrome Web Store listing, December 21, 2026).
+    # Kept off the sitemap and out of search: the extension is unlisted, and the store links here directly.
+    body = page_hero([("Home", "/"), ("Legal", "/legal/"), ("Privacy", "/legal/privacy/"), ("Barnes New Tab", None)], "Legal",
+                     "Barnes New Tab Privacy Policy.", "What the Barnes New Tab browser extension reads, what it saves, and where.")
+    body += f'''
+<section class="section">
+  <div class="wrap prose">
+    <p class="small muted">Effective December 21, 2026.</p>
+    <h2>What the Extension Does</h2>
+    <p>Barnes New Tab replaces the browser&rsquo;s new tab page with a start page for the person who installs it. After that person signs in with a Microsoft 365 work account, the page shows their meetings, recent files, saved shortcuts and dashboard links, and the items from a project feed that need them, where they can type a reply or a quick note.</p>
+    <h2>Data It Reads</h2>
+    <ul>
+      <li>The signed-in user&rsquo;s name and account address, to greet them and show which account is in use.</li>
+      <li>The signed-in user&rsquo;s calendar events for the next one to three days.</li>
+      <li>The names and links of the signed-in user&rsquo;s recently changed Microsoft 365 files.</li>
+      <li>A project feed file on the firm&rsquo;s SharePoint site.</li>
+    </ul>
+    <h2>Data It Saves</h2>
+    <ul>
+      <li>One layout file in the signed-in user&rsquo;s own OneDrive (Apps &gt; Barnes New Tab), holding their shortcuts and page settings, so the same layout appears in each of their browsers.</li>
+      <li>Small reply files in the same OneDrive folder (Apps &gt; Barnes New Tab &gt; inbox), one for each reply, note or &ldquo;done&rdquo; mark the user types on the page, so the user&rsquo;s own project tracker can pick them up. Each holds the text typed, the project item it is about, the time and which browser sent it.</li>
+      <li>A count of which shortcut and dashboard links the user clicks, kept only in the browser on the user&rsquo;s own computer for 30 days, to list the most-used links first. It is never sent anywhere.</li>
+      <li>A copy of the layout and of the page&rsquo;s cards in the browser&rsquo;s extension storage on the user&rsquo;s own computer, so the page opens quickly and works offline. Clear Cache in Settings removes the card copy, and removing the extension removes all of it.</li>
+      <li>Microsoft access tokens, kept in browser memory only and never written to disk.</li>
+    </ul>
+    <h2>What It Does Not Do</h2>
+    <ul>
+      <li>It does not read the pages the user visits or their browsing history.</li>
+      <li>It does not send any data to J.T. Barnes &amp; Associates, PLLC or to anyone other than Microsoft, whose services hold the user&rsquo;s own data.</li>
+      <li>It does not sell, share or use data for advertising, credit or lending decisions, or any purpose other than showing the start page.</li>
+    </ul>
+    <h2>Removing Access</h2>
+    <p>The user can sign out in Settings, remove the extension, or revoke the app&rsquo;s access in their Microsoft account. The layout file and the reply files can be deleted from OneDrive at any time.</p>
+    <h2>Contact</h2>
+    <p>Questions can be sent to <a href="mailto:admin@jtbarnespllc.com">admin@jtbarnespllc.com</a>. This website&rsquo;s own <a href="/legal/privacy/">privacy policy</a> covers visits to jtbarnespllc.com.</p>
+  </div>
+</section>'''
+    page("/legal/privacy/barnes-new-tab/", "Barnes New Tab Privacy Policy",
+         "Privacy policy for the Barnes New Tab browser extension.", body, noindex=True)
+
 
 def build_404():
     body = page_hero([("Home", "/"), ("Not found", None)], "Page not found",
